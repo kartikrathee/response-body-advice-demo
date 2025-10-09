@@ -1,0 +1,5 @@
+API response wrapper
+
+Description: Implement a ResponseBodyAdvice to automatically wrap all successful REST controller responses in a consistent JSON structure. For example, a method returning a User object should be transformed into a response body like { "status": "success", "data": { ...user_data... } }. This ensures a uniform response format across the entire API.
+
+Skills Tested: Spring MVC internals (ResponseBodyAdvice), response body manipulation, and API design consistency.
